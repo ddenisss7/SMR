@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases en CSS</title>
+    <style>
+        p {
+            color: rgb(150, 182, 223);
+        }
+
+        .textocentrado {
+            text-align: center;
+        }
+
+        .rojo {
+            color: red;
+        }
+
+        .derecha {
+            text-align: end;
+        }
+
+        p.negrita{
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mi título de Clases</h1>
+    <h2 class="textocentrado">¿Qué son las clases en CSS?</h2>
+    <p>Una clases es un conjunto de reglas bajo el nombre que yo le quiera dar</p>
+    <p class="textocentrado rojo">Además, las aplicaré sobre los elementos QUE YO QUIERA.</p>
+    <p class="textocentrado derecha">Para crear una clase necesitamos ponerle el . delante del nombre</p>
+    <hr>
+    <div>
+        <span class="negrita">Esto es un texto span</span>
+        <p class="negrita">Aquí combino clases con selectores</p>
+        <p>Este es mi segundo párrafo</p>
+    </div>
+</body>
+</html>

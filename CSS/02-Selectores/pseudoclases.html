@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudoclases</title>
+    <style>
+        button {
+            background-color: chartreuse;
+            color: rgb(167, 18, 180);
+        }
+        button:hover {
+            background-color: aquamarine;
+            color: black;
+            transition: ease-in .4s;
+        }
+        input {
+            background-color: hotpink;
+            border-radius: 20px;
+            transition: background ease-in .6s;
+        }
+        input:focus {
+            outline: 2px solid blue;
+            background-color: khaki;
+        }
+    </style>
+</head>
+<body>
+    <h2>Pseudoclases en CSS</h2>
+    <hr>
+    <button>Primer Botón</button>
+    <button>Pascual</button>
+    <br> <br>
+    <form>
+        <label for="name">Nombre:</label>
+        <input type="text" name="name" id="name">
+        <br>
+        <br>
+        <label for="password" name="password" id="password">Password</label>
+        <input type="password" name="password" id="password">
+    </form>
+</body>
+</html>

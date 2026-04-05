@@ -1,0 +1,21 @@
+.cuadrado {
+    width: 100px;
+    height: 100px;
+    background-color: lightgreen;
+}
+
+.elemento {
+    width: 100%;
+    height: 200px;
+    background-color: beige;
+    background-image: url(https://picsum.photos/565/150);
+    /* background-repeat: para elegir cómo se debe de repetir la imagen */
+    background-repeat: no-repeat;
+    /* background-position: elige la orientación de la imagen*/
+    /* background-position: right bottom; */
+    /*tambien se puede con porcentajes*/
+    /* background-position: 50% 50%;   center, top, right, bottom... o por porcentajes*/
+    background-size: cover;
+    /* cover=escala, contain=escala sin recortar y tambien valores (px, %, etc...) */
+    
+}

@@ -1,0 +1,28 @@
+/* Selector UNIVERSAL */
+* {
+    color: rgb(57, 57, 153);
+}
+/* Selector de ETIQUETA */
+h2, p {
+    color: rgb(9, 114, 49);
+    background-color: rgba(205, 134, 63, 0.356);
+}
+
+/* todos los parrafos contenido es un section */
+section  p {
+    color: red;
+}
+/* Selector de clase */
+.textoazul {
+    color: rgb(59, 156, 156);
+}
+/* Selectores de IDENTIFICADOR */
+
+#articulo2 {
+    text-align: end;
+    background-color: blueviolet;
+}
+
+#articulo1 p.textoazul{
+    color: rgb(0, 0, 0);
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades</title>
+    <style>
+        body {
+            background-color: rgb(161, 176, 224);
+        }
+        h1 {
+            color: rgb(139, 95, 160);
+        }
+        hr {
+            border-color: red;
+            /* Border style da forma a la linea dashed, solid, etc...*/
+            border-style: solid;
+            border-width: 2px;
+          /* Border hace lo mismo de la siguiente manera: */
+           border: red solid 6px;
+           border-radius: 100%;
+        }
+        h2 {
+            font-family: 'Comic Sans MS', sans-serif;
+        }
+        p {
+            font-size: 21px;
+            font-weight: normal;
+        }
+        /* el valor "em" coge un tamaño en relación del "padre" (el tamñaño del párrafo) */
+        
+        /* span {
+            font-size: 0.7em;
+            font-style: italic;
+        } */
+         .negrita {
+            font-weight: bold;
+         }
+         .cursiva {
+            font-style: italic;
+         }
+         .denis {
+            /*end, start, center y justify */
+            text-align: justify;
+         }
+         .smr2 {
+            /* line-through es tachado */
+            text-decoration: overline;
+         }
+         a {
+            text-decoration: none;
+         }
+    </style>
+</head>
+<body>
+    <h1>Propiedades de CSS</h1>
+    <hr>
+    <h2>Colores con transparencia</h2>
+    <p>Esto <span>es un párrafo</span> que incluimos en nuestra web</p>
+    <p class="denis">Lorem ipsum dolor sit, <span class="negrita cursiva">amet consectetur adipisicing elit</span>. Alias dolor harum totam, quod repudiandae autem atque error corporis, illum ab rem nam? Maxime, sint laudantium.</p>
+    <p class="smr2">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium, eius.</p>
+    <a href="https://google.es" target="_blank">Ir a Google</a>
+</body>
+</html>
